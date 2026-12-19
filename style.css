@@ -1,0 +1,20 @@
+body {
+  background-color: #f4f6f9;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.todo-card {
+  max-width: 500px;
+  border: none;
+  border-radius: 10px;
+}
+
+.task-text {
+  cursor: pointer;
+  word-break: break-word;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #888;
+}
